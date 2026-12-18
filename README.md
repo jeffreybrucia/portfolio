@@ -7,7 +7,7 @@ Portfolio site for Jeff Brucia, Principal Product Designer (B2C loyalty & retent
 | Folder | What it is |
 |---|---|
 | `site/` | The live portfolio, ready to deploy as a static site. `index.html` plus its media (videos, posters, background, prototype). **This is the current, up-to-date version.** |
-| `design-system/` | Design tokens (`tokens.css`) and the rules behind them (`DESIGN-SYSTEM.md`). |
+| `design-system/` | Live-site tokens (`tokens.css`, `DESIGN-SYSTEM.md`) **and** the earlier React component library (`react-components/`, `REACT-DESIGN-SYSTEM.md`). |
 | `docs/` | `HANDOFF.md`: how the site is built, what's still open, how to deploy and continue. |
 | `legacy-vite-source/` | The earlier readable Vite + React source. **Out of date** (see `docs/HANDOFF.md`), kept only as a starting point for a clean rebuild. |
 
