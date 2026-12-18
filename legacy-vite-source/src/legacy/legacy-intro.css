@@ -1,0 +1,62 @@
+/* LEGACY INTRO styles (intro-card variant). Imported by src/legacy/IntroCard.jsx */
+/* ---------- Floating card → pill nav ---------- */
+.card { position: fixed; z-index: 20; background: var(--surface); overflow: hidden; will-change: height, left, right;
+  box-shadow: 0 8px 32px rgba(0,0,0,.10), 0 2px 8px rgba(0,0,0,.06); }
+.card__row { position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; }
+.card__name { position: relative; background: none; border: 0; padding: 0; text-align: left; }
+.card__hi, .card__nm { display: block; white-space: nowrap; }
+.card__hi { font-size: var(--hi); }
+.card__nm { position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 16px; font-weight: 600; }
+.card__right { display: flex; align-items: center; }
+.btn-chat { display: inline-flex; align-items: center; justify-content: center; background: var(--ink); color: var(--on-ink); border-radius: 999px; text-decoration: none; font-size: 16px; font-weight: 500; white-space: nowrap; overflow: hidden; }
+.btn-theme { border-radius: 50%; border: 0; background: var(--canvas); display: grid; place-items: center; padding: 0; }
+.card__statement { position: absolute; display: flex; flex-direction: column; gap: 28px; }
+.card__statement h1 { margin: 0; font-size: var(--intro-h1); line-height: 1.02; letter-spacing: var(--intro-track); }
+.card__statement p { margin: -8px 0 0; max-width: 620px; font-size: var(--sub); line-height: 1.45; color: var(--text2); }
+
+/* ---------- Nav (project pages) menu ---------- */
+.menu { position: fixed; z-index: 19; left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 16px)); background: var(--surface); border-radius: 24px; padding: 8px; box-shadow: 0 16px 48px rgba(0,0,0,.16); }
+.menu a { display: block; padding: 14px 16px; border-radius: 16px; text-decoration: none; }
+.menu a:hover, .menu a[aria-current='page'] { background: var(--canvas); }
+.menu small { display: block; color: var(--muted2); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+
+
+/* sticky Expedia bar */
+.peek { position: sticky; z-index: 5; height: var(--peek-h); padding: 0 var(--intro-side); display: flex; align-items: center; justify-content: space-between; }
+.peek__blur { position: absolute; left: 0; right: 0; pointer-events: none; }
+.peek__blur > div { position: absolute; inset: 0; }
+.peek__logo, .peek__role { position: relative; }
+.peek__logo { display: inline-flex; align-items: center; gap: 8px; height: 32px; color: var(--ink); }
+.peek__logo img { height: 28px; width: auto; display: block; }
+/* Wordmark is live text in the theme ink colour so it reads in light and dark. Swap for the official SVG logotype (fill: currentColor) when available. */
+.peek__logo span { font-weight: 600; font-size: 20px; letter-spacing: -.02em; line-height: 1; }
+.peek__role { font-size: var(--peek-label); color: var(--text2); }
+
+/* ---------- Expanding project nav (project pages) ---------- */
+.card--nav { transition: height .45s cubic-bezier(.2,.8,.2,1), border-radius .45s cubic-bezier(.2,.8,.2,1); }
+.card__row--nav { display: grid; grid-template-columns: 1fr auto 1fr; }
+.card__row--nav .card__right { justify-self: end; }
+.nav-trigger { display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; padding: 8px 12px; border-radius: 999px; font-size: 15px; font-weight: 500; max-width: 46vw; }
+.nav-trigger:hover { background: var(--canvas); }
+.nav-trigger__label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sheet { position: absolute; left: 0; right: 0; padding: 4px 12px 12px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gutter); transition: opacity .3s ease; }
+.sheet__card { display: block; text-decoration: none; padding: 8px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
+.sheet__card.is-current { background: var(--canvas); border: 2px solid var(--ink); padding: 7px; }
+.sheet__img { position: relative; height: 130px; border-radius: 10px; margin-bottom: 10px; }
+.sheet__here { position: absolute; left: 8px; bottom: 8px; background: #fff; color: #1A1A18; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+.sheet__card small { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted2); }
+.sheet__card b { display: block; margin-top: 2px; font-size: 15px; font-weight: 500; }
+@media (max-width: 767px) { .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .sheet__img { height: 84px; } .sheet__card b { font-size: 14px; } }
+
+.card__nm--center { position: static; transform: none; flex: 1 1 auto; text-align: center; }
+.sheet__theme { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); font-size: 14px; }
+@media (min-width: 768px) { .sheet__theme { display: none; } }
+
+.sheet__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding-top: 4px; }
+.sheet__pill { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 44px; padding: 0 20px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 15px; text-decoration: none; }
+.sheet__pill[aria-current='page'] { background: var(--canvas); border-color: var(--ink); }
+.sheet__chat { height: 44px; padding: 0 22px; }
+@media (max-width: 767px) { .sheet__foot { flex-direction: column; align-items: stretch; } .sheet__pill, .sheet__chat { width: 100%; } }
+
+.peek__item { transition: opacity .4s ease, transform .4s cubic-bezier(.2,.8,.2,1); }
+.peek__item.is-hidden { opacity: 0; transform: translateY(-20px); pointer-events: none; }
