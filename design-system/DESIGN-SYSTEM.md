@@ -1,6 +1,6 @@
 # Portfolio design system
 
-> **Fonts (decided):** Newsreader for headings + **Outfit** for body, matching the live portfolio build. The React component library in `react-components/` (docs: `REACT-DESIGN-SYSTEM.md`) was originally written with Geist; its font token and docs now use Outfit too. It isn't wired into the live page, which is a static build in `site/`.
+> **Fonts (decided):** Newsreader for headings + **Outfit** for body, matching the live portfolio build. The React component library in `react-components/` (docs: `REACT-DESIGN-SYSTEM.md`) was originally written with Geist; its font token and docs now use Outfit too. Its `styles/index.css` loads Newsreader and Outfit from Google Fonts. It isn't wired into the live page, which is a static build in `site/`.
 
 Source of truth for values is `tokens.css` (extracted from the live site). This file explains how they're used.
 
