@@ -8,7 +8,7 @@ reason; prefer reusing one over adding one.
 | Group | Tokens | Notes |
 | --- | --- | --- |
 | Color | `--color-bg #FAF9F6`, `--color-surface #FFF`, `--color-surface-muted #F2F0EC`, `--color-text #202020`, `--color-text-secondary #777570`, `--color-border #E8E6E1` | Warm neutral. Inverse set (`--color-*-inverse`) for dark bands and text over imagery. No accent color — add one only for a real interaction need. |
-| Type families | `--font-display` Newsreader (`--weight-display` 400) · `--font-sans` Geist | Serif = hero, case titles, section headings, pull quotes only. |
+| Type families | `--font-display` Newsreader (`--weight-display` 400) · `--font-sans` Outfit | Serif = hero, case titles, section headings, pull quotes only. |
 | Type scale | `--text-hero` 44→88 · `--text-case-title` 40→64 · `--text-section` 32→48 · `--text-card-title` 20→24 · `--text-body-lg` 17→18 · `--text-body` 16 · `--text-body-sm` 15 · `--text-label` 13 · `--text-label-sm` 11 | Fluid via `clamp()` between ~375 and 1440px viewports. |
 | Spacing | `--space-1` 4 · `-2` 8 · `-3` 12 · `-4` 16 · `-6` 24 · `-8` 32 · `-12` 48 · `-16` 64 · `-24` 96 | 4px base. Semantic: `--page-margin`, `--section-gap`, `--grid-gap` (12px). |
 | Sizing | `--size-icon-button` 44 · `--size-nav` 64 · `--ratio-card` 3/4 | |

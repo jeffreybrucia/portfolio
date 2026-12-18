@@ -10,14 +10,14 @@ import styles from './Text.module.css';
  *   hero        Newsreader · homepage hero (64–88px)
  *   caseTitle   Newsreader · case study title (40–64px)
  *   section     Newsreader · section heading (32–48px)
- *   subsection  Geist · subsection heading
- *   cardTitle   Geist · project card title (20–24px)
- *   bodyLg      Geist · lead paragraph
- *   body        Geist · default copy
- *   bodySm      Geist · captions, dense copy
- *   label       Geist · metadata, eyebrow (13px)
- *   labelSm     Geist · tiny labels (11px, uppercase)
- *   stat        Geist · large numeric data point
+ *   subsection  Outfit · subsection heading
+ *   cardTitle   Outfit · project card title (20–24px)
+ *   bodyLg      Outfit · lead paragraph
+ *   body        Outfit · default copy
+ *   bodySm      Outfit · captions, dense copy
+ *   label       Outfit · metadata, eyebrow (13px)
+ *   labelSm     Outfit · tiny labels (11px, uppercase)
+ *   stat        Outfit · large numeric data point
  */
 export type TextVariant =
   | 'hero'

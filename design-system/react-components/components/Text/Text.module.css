@@ -27,7 +27,7 @@
   line-height: var(--leading-heading);
 }
 
-/* Functional — Geist. Hierarchy via size and weight only. */
+/* Functional — Outfit. Hierarchy via size and weight only. */
 .subsection {
   font-size: var(--text-subsection);
   line-height: var(--leading-tight);

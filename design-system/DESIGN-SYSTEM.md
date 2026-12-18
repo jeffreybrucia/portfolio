@@ -1,9 +1,6 @@
 # Portfolio design system
 
-> **Two versions exist in this repo — decide which is the source of truth.**
-> - **Live site (this file + `tokens.css`):** Newsreader headings + **Outfit** body, warm-neutral light / navy dark, values extracted from `site/index.html`.
-> - **React component library (`react-components/` + `REACT-DESIGN-SYSTEM.md`):** the earlier system from the first Vite build: Newsreader + **Geist**, warm neutral `#FAF9F6`, typed components (Text, Button, Nav, ProjectCard, Media…). Not used by the live page.
-> Both use Newsreader for headings; the sans differs (Outfit vs Geist).
+> **Fonts (decided):** Newsreader for headings + **Outfit** for body, matching the live portfolio build. The React component library in `react-components/` (docs: `REACT-DESIGN-SYSTEM.md`) was originally written with Geist; its font token and docs now use Outfit too. It isn't wired into the live page, which is a static build in `site/`.
 
 Source of truth for values is `tokens.css` (extracted from the live site). This file explains how they're used.
 
